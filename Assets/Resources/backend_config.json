@@ -1,0 +1,8 @@
+{
+  "Enabled": true,
+  "BaseUrl": "https://spacegame-backend.onrender.com/api",
+  "ApiKey": "my_game_secret_2026_x9k2",
+  "AdminKey": "GG_ADMIN_2026_v9Qp7mK2xR4tN8cL5wZ1",
+  "AdminUsers": "space",
+  "TimeoutSec": 8
+}
